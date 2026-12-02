@@ -1,0 +1,33 @@
+{
+  "name": "magento-scraper-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for extracting Magento 2 and Adobe Commerce product catalogs and stock status via Apify.",
+  "type": "module",
+  "main": "cli.js",
+  "bin": {
+    "magento-scraper-mcp": "cli.js"
+  },
+  "files": [
+    "cli.js",
+    "lib",
+    "mcp.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "apify",
+    "ai-agents",
+    "magento",
+    "adobe-commerce",
+    "ecommerce",
+    "catalog"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jvondev/magento-scraper-mcp.git"
+  },
+  "homepage": "https://apify.com/jvon/magento-scraper"
+}

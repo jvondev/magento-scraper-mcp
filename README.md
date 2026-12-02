@@ -1,6 +1,6 @@
 # magento-scraper-mcp
 
-MCP server for extracting Magento 2 and Adobe Commerce product catalogs and stock status via Apify.
+MCP server for Magento 2 and Adobe Commerce product catalogs and stock status via Apify.
 
 - Actor page & pricing: [jvon/magento-scraper](https://apify.com/jvon/magento-scraper)
 - Transport: Apify Standby HTTP with async run fallback
